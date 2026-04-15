@@ -1,0 +1,51 @@
+# ---------- Python ----------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+env/
+
+# ---------- FastAPI / Uvicorn ----------
+*.log
+
+# ---------- STT / Audio ----------
+*.wav
+*.mp3
+*.flac
+recordings/
+audio_chunks/
+model/
+vosk-model*/
+
+# ---------- Secrets ----------
+firebase-service-account.json
+*.pem
+*.key
+*.crt
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+
+# ---------- VS Code ----------
+.vscode/
+
+# ---------- Flutter ----------
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# ---------- Android ----------
+android/.gradle/
+android/local.properties
+
+# ---------- iOS ----------
+ios/Pods/
+ios/Runner.xcworkspace
+
+# ---------- Node (if any) ----------
+node_modules/

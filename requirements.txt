@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+firebase-admin
+google-cloud-firestore
+bcrypt
+pydantic
+python-dotenv
+psycopg2-binary
