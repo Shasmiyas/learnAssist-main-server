@@ -1,51 +1,48 @@
-# ---------- Python ----------
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.env
-.venv/
+
+# Virtual environment
 venv/
 env/
+.venv/
 
-# ---------- FastAPI / Uvicorn ----------
-*.log
+# Environment variables
+.env
 
-# ---------- STT / Audio ----------
-*.wav
-*.mp3
-*.flac
-recordings/
-audio_chunks/
-model/
-vosk-model*/
+# VS Code
+.vscode/
 
-# ---------- Secrets ----------
-firebase-service-account.json
-*.pem
-*.key
-*.crt
-
-# ---------- OS ----------
+# OS files
 .DS_Store
 Thumbs.db
 
-# ---------- VS Code ----------
-.vscode/
+# Logs
+*.log
 
-# ---------- Flutter ----------
-build/
-.dart_tool/
-.flutter-plugins
-.flutter-plugins-dependencies
+# Database files
+*.db
+*.sqlite3
 
-# ---------- Android ----------
-android/.gradle/
-android/local.properties
+# Audio files (ignore generated ones if not needed)
+*.wav
+*.pcm
 
-# ---------- iOS ----------
-ios/Pods/
-ios/Runner.xcworkspace
+# Secrets / credentials
+serviceAccount.json
 
-# ---------- Node (if any) ----------
-node_modules/
+# Cache
+.cache/
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+htmlcov/
+.coverage
+
+# FastAPI specific
+*.pid
+serviceAccount.json 
